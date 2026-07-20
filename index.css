@@ -1,0 +1,76 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    background-color: #141414;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #1f1f1f;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    gap: 20px;
+    width: 100%;
+    max-width: 380px;
+    border-radius: 15px;
+}
+
+.container img {
+    width: 24%;
+    border-radius: 50%;
+}
+
+ul {
+    list-style: none;
+    width: 100%;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+}
+
+a {
+    display: block;
+    text-decoration: none;
+    background-color: #333333;
+    color: #ffffff;
+    text-align: center;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    background-color: #c5f82a;
+    color: #141414;
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M9 2a1 1 0 0 0-1 1v8.3l-1.1-.9a1.8 1.8 0 0 0-2.5.2 1.8 1.8 0 0 0 .2 2.5l5.2 5.2A6 6 0 0 0 14 20h3a5 5 0 0 0 5-5v-4.5a2.5 2.5 0 0 0-4.3-1.7V6a1 1 0 0 0-2 0v2.5h-1V4a1 1 0 0 0-2 0v4.5h-1V3a1 1 0 0 0-1-1z" fill="black" stroke="white" stroke-width="1.5" stroke-linejoin="round"/></svg>') 8 2, pointer;
+}
+
+h2 {
+    color: white;
+}
+
+h5 {
+    color: #c5f82a;
+}
+
+p {
+    color: #e8e5e5;
+}
